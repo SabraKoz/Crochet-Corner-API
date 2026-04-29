@@ -1,0 +1,23 @@
+[
+    {
+        "model": "crochetapi.projectlevel",
+        "pk": 1,
+        "fields": {
+            "name": "Beginner"
+        }
+    },
+    {
+        "model": "crochetapi.projectlevel",
+        "pk": 2,
+        "fields": {
+            "name": "Intermediate"
+        }
+    },
+    {
+        "model": "crochetapi.projectlevel",
+        "pk": 3,
+        "fields": {
+            "name": "Advanced"
+        }
+    }
+]

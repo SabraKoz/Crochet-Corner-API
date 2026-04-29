@@ -1,0 +1,30 @@
+[
+    {
+        "model": "crochetapi.projecttype",
+        "pk": 1,
+        "fields": {
+            "name": "Hat"
+        }
+    },
+    {
+        "model": "crochetapi.projecttype",
+        "pk": 2,
+        "fields": {
+            "name": "Scarf"
+        }
+    },
+    {
+        "model": "crochetapi.projecttype",
+        "pk": 3,
+        "fields": {
+            "name": "Blanket"
+        }
+    },
+    {
+        "model": "crochetapi.projecttype",
+        "pk": 4,
+        "fields": {
+            "name": "Pet Bed"
+        }
+    }
+]

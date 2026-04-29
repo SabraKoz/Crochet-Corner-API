@@ -1,0 +1,182 @@
+[
+    {
+        "model": "crochetapi.project",
+        "pk": 1,
+        "fields": {
+            "name": "Velvet Infinity Scarf",
+            "instructions": "1 skein of Bernat Crushed Velvet yarn in Deep Gray color. \n\nChain 26. \nRow 1: Half double crochet (hdc) in second stitch from hook, then half double crochet in each stitch to the end of the chain (25 stitches per row). Chain 1 and turn. \nRow 2: hdc in each stitch across (25 stitches).\n\nContinue until end of skein, leave just enough yarn to attach ends together. \nSingle stitch (or sew) both ends of scarf together to make an infinity scarf.",
+            "skeins": 1,
+            "weight": 5,
+            "hook": "I/9",
+            "image_path": "",
+            "type": 2,
+            "level": 2,
+            "user": 4
+        }
+    },
+    {
+        "model": "crochetapi.project",
+        "pk": 2,
+        "fields": {
+            "name": "Waffle Pattern Throw Blanket",
+            "instructions": "This blanket can be made with one or many colors of yarn. \nI used 2 colors: main color Ice Blue, accent color Light Gray. \n\nChain in multiples of 3, plus 2. \nFor large throw blanket: Chain 164 in main color. \n\nRow 1: Double crochet (DC) in 4th stitch from hook, and continue in each stitch (141 stitches total in row). Chain 2 and turn (this turning chain counts as the first DC of the next row). \nRow 2: Front Post Double Crochet (fpdc) in next stitch, then DC in next 2 stitches, 1 fpdc. Repeat to the end of row, end with DC in top of previous row's turning chain, chain 2 and turn. \nRow 3: DC in next stitch, fpdc in next 2 stitches, DC in next stitch, continue across.\n\nThis pattern will continue for the rest of the blanket, make it as long as you want, changing colors if you want. \n\nFor this blanket I did 6 rows of Ice Blue, then 4 rows of Light Gray, and back to 6 rows of Ice Blue. \nI added an optional single crochet border.",
+            "skeins": 10,
+            "weight": 4,
+            "hook": "I/9",
+            "image_path": "",
+            "type": 3,
+            "level": 3,
+            "user": 1
+        }
+    },
+    {
+        "model": "crochetapi.project",
+        "pk": 3,
+        "fields": {
+            "name": "V Stitch Blanket",
+            "instructions": "This blanket can be made with one or many colors of yarn.\nI used 3 colors: beige, light teal, pale amethyst.\n\nChain 124. \nRow 1: 2 Double Crochet (DC) in 4th stitch from hook, skip 1 chain, 2 DC in next chain, repeat to end, 1 DC in last chain, chain 3 and turn. \nRow 2: 2 DC in middle of each DC pair across, 1 DC into chain, chain 3 and turn.\n\nRepeat until desired length, changing colors if you want.\nFor this blanket I did: \n8 rows of beige\n*1 row of pale amethyst\n2 rows of beige\n2 row of light teal\n1 row of beige\n2 rows of light teal\n2 rows of beige\n1 row of pale amethyst\n6 rows of beige\nRepeat from * and ending with 8 rows of beige.\nI added an optional small border of 2 rows of single crochet in light teal.",
+            "skeins": 8,
+            "weight": 4,
+            "hook": "H/8",
+            "image_path": "",
+            "type": 3,
+            "level": 2,
+            "user": 3
+        }
+    },
+    {
+        "model": "crochetapi.project",
+        "pk": 4,
+        "fields": {
+            "name": "Infinity Hood Scarf",
+            "instructions": "I used Caron Simply Soft yarn for this scarf. \n\nChain 100 stitches, slip stitch to first chain to make a circle, chain 1, pull down and turn.\n\nRow 1: Half Double Crochet (hdc) in each chain all around (100 stitches total), slip stitch into first hdc (not into the first chain), chain 1, pull down, turn. \nRow 2: hdc in back/3rd loop for each stitch all around (100 stitches total).\n\nRepeat row 2 until wide enough to cover your head and neck and/or until both skeins are gone.",
+            "skeins": 2,
+            "weight": 4,
+            "hook": "J/10",
+            "image_path": "",
+            "type": 2,
+            "level": 3,
+            "user": 2
+        }
+    },
+    {
+        "model": "crochetapi.project",
+        "pk": 5,
+        "fields": {
+            "name": "Chunky Blanket",
+            "instructions": "Bernat Blanket Big yarn\n\nIt may be easier to hand knit than using a hook or needles.\nYou can tie skeins together, or sew them together for a smoother look and feel and to take up less yarn.\n\nMake a slip knot (loop the yarn and pull working yarn through the hole, tighten by holding both tails and pulling tight). \nDon't count this first loop as a stitch. \nUse your fingers to measure the size of each loop, these initial chain loops should be about 4 fingers big.\nCast on 40 stitches by pulling the yarn through each new loop (67 inches wide). \n\nRow 1: Pull up loops in bumps on the back of the chain (40 loops). Each stitch should now be between 2-3 fingers big.\nRow 2: Skip the first loop that you just pulled up, pull up loops across.\n\nRepeat row 2 until desired length (this one is 74 inches long).\nCast off by pulling up a bigger loop (back to 4 fingers big), and pulling the new loop through the previous loop. Pull yarn all the way through the very last loop and weave in the tail (option to sew it as well since these chunky yarns easily slip out if they are only weaved in).",
+            "skeins": 11,
+            "weight": 7,
+            "hook": "U/Hands",
+            "image_path": "",
+            "type": 3,
+            "level": 1,
+            "user": 5
+        }
+    },
+    {
+        "model": "crochetapi.project",
+        "pk": 6,
+        "fields": {
+            "name": "Wave Blanket",
+            "instructions": "Chain in multiples of 12 plus 3. For this blanket I did 156, plus 3.\n\nRow 1: Double crochet (DC) in 4th chain from hook, first 3 chains count as a DC. *1 DC in each of the 3 chains, DC 2 together (before pulling through the last 2 loops in first DC, start another DC in the next stitch and then pull through all loops), do this twice, 1 DC in each of the next 3 chains, 2 DC in next 2 chains (place 2 DC in 1 chain). Repeat from * across to the last chain, 2 DC in last chain. Chain 3 and turn.\nRow 2: DC in next stitch (4th chain from hook), *1 DC in next 3 stitches, 2 DC together twice, 1 DC in next 3 stitches, 2 DC in next 2 stitches. Repeat from * across to the last stitch, 2 DC into last stitch. Chain 3 and turn.\n\nRepeat row 2 until desired length.",
+            "skeins": 12,
+            "weight": 4,
+            "hook": "G/7",
+            "image_path": "",
+            "type": 3,
+            "level": 1,
+            "user": 5
+        }
+    },
+    {
+        "model": "crochetapi.project",
+        "pk": 7,
+        "fields": {
+            "name": "Rainbow Baby Blanket",
+            "instructions": "I used 4 different colors (Blue, Lavender, Green, Pink), plus a main color (white).\n\nChain 145 with main color.\nRow 1: Using dominate color Double crochet (DC) in 5th chain from hook. Chain 1, skip next chain, 1 DC in next space. Repeat to end.\nRow 2: Change color, chain 1, turn, 1 Single crochet (SC) in first chain space. Chain 1, 1 SC in next space. Repeat to end.\nRow 3: Change to main color. Chain 4, turn, DC in next chain space. Chain 1, 1 DC in next space. Repeat to end.\n\nRepeat rows 2 and 3 until you reach the desired length.\n\nTo hide all the color changes use a fringe or single crochet border.",
+            "skeins": 6,
+            "weight": 4,
+            "hook": "H/8",
+            "image_path": "",
+            "type": 3,
+            "level": 2,
+            "user": 6
+        }
+    },
+    {
+        "model": "crochetapi.project",
+        "pk": 8,
+        "fields": {
+            "name": "Slouchy Pattern Hat",
+            "instructions": "I used Caron Simply Soft yarn for this hat.\n\nMagic Circle - wrap yarn loosely around first 2 fingers of left hand (once or twice), insert hook into top of loop, draw up loop from working yarn, remove fingers, pull loop closed only after all stitches are in place for the foundation.\n\nCluster Stitch – Yarn over, insert hook into stitch, pull up a loop, yarn over, pull through 2 loops, yarn over, insert hook into stitch, pull up a loop, yarn over, pull through 2 loops, yarn over, pull through all 3 loops.\n\nRow 1: Chain 2, place 9 Half Double crochet (hdc) stitches into the loop, slip stitch to join (10).\nRow 2: Chain 2, place 2 hdc into each stitch, slip stitch to join (20).\nRow 3: Chain 2, *hdc in the next stitch, 2 hdc into the next stitch* Repeat * around slip stitch to join (30).\nRow 4: Chain 2, *hdc into the next 2 stitches, 2 hdc into the next stitch* Repeat * around slip stitch to join (40).\nRow 5: Chain 3, *skip the first stitch, cluster stitch into the next stitch, cross over by placing a cluster stitch into the previous skipped stitch* Repeat * to the end of the round and join with a slip stitch into the beginning chain. ( 20 Crossed Clusters).\n\nRepeat Row 5 for 9 more rows (10 rows total of the cluster stitches).\n\nRow 15: Chain 1, *Single crochet (SC) into the next stitch, 2 SC into the next stitch* Repeat * to the end and join with a slip stitch. (60).\nRow 16: Chain 1, SC around join with a slip stitch.\n\nRepeat Row 16 for 4 more rows (5 total rows of single crochet stitches).\nTie off and weave in the ends.",
+            "skeins": 1,
+            "weight": 4,
+            "hook": "H/8",
+            "image_path": "",
+            "type": 1,
+            "level": 2,
+            "user": 6
+        }
+    },
+    {
+        "model": "crochetapi.project",
+        "pk": 9,
+        "fields": {
+            "name": "Thick Pompom Hat",
+            "instructions": "I used 2 different color yarns (ice blue and light gray), and tied them together to make a thick, multi-color hat.\n\nStart with a magic circle.\nRow 1: Half Double crochet (hdc) 10 stitches inside the magic circle, and pull the circle tight after all stitches are in, slip stitch to join, chain 1.\nRow 2: 2 hdc in each stitch around, slip stitch to join (20 stitches total), chain 1.\nRow 3: 2 hdc, 1 hdc, repeat around, slip stitch to join (30 stitches total), chain 1.\nRow 4: 2 hdc, 1 hdc in next 2 stitches, repeat around (40 stitches total), chain 1.\nRow 5: 2 hdc, 1 hdc in next 3 stitches, repeat around (50 stitches total), chain 1.\nRow 6: 1 hdc in each stitch around (50 stitches total), chain 1.\n\nRepeat row 6 for 5 more rows.\n\nSwitch to light gray only and an I/9 hook for the band.\nChain 8.\nRow 1: hdc in each stitch on the chain (working back towards the base of the hat), slip stitch to base, and turn.\nRow 2: hdc in back post/third loop in each stitch (7 stitches total), chain 1 and turn.\n\nRepeat this all the way around the hat, attaching the band to the base of the hat along the way.\n\nOptional: make a pompom and pull the tail through the top hole of the hat and secure it.",
+            "skeins": 2,
+            "weight": 4,
+            "hook": "K/10.5",
+            "image_path": "",
+            "type": 1,
+            "level": 3,
+            "user": 5
+        }
+    },
+    {
+        "model": "crochetapi.project",
+        "pk": 10,
+        "fields": {
+            "name": "Basket Weave Blanket",
+            "instructions": "Chain in multiples of 8 plus 4. For this blanket I did 108.\n\nRow 1: Double crochet (DC) in 4th chain from hook (counts as 1 DC), DC in all chains to end, chain 3 and turn.\nRow 2: 3 Front Post DC (fpdc), 4 Back Post DC (bpdc), 4 fpdc, 4 bpdc. Repeat to end, chain 3 and turn.\nRow 3: fpdc in all front posts, bpdc in all back posts, chain 3 and turn.\nRow 4: Repeat row 3.\nRow 5: Now bpdc in all the front posts, and fpdc in all the back posts, chain 3 and turn.\nRow 6-8: fpdc in all front posts, bpdc in all back posts, chain 3 and turn.\n\nRepeat this pattern until desired length: 4 rows stay the same, then switch to the opposite for 4 rows.\nOptional single crochet border hides awkward sides.",
+            "skeins": 8,
+            "weight": 4,
+            "hook": "I/9",
+            "image_path": "",
+            "type": 3,
+            "level": 3,
+            "user": 6
+        }
+    },
+    {
+        "model": "crochetapi.project",
+        "pk": 11,
+        "fields": {
+            "name": "Chunky Cat Bed",
+            "instructions": "Bernat Big Blanket yarn\n\nStart by making a slip knot.\n\nRow 1: 6 Single crochets (sc) into slip knot, pull knot tight after all stitches are in.\nRow 2: 2 sc in each stitch around (12 total stitches).\nRow 3: *2 sc in first stitch, 1 sc in next 2 stitches, repeat from * all around (16 total stitches).\nRow 4: *2 sc in first stitch, 1 sc in next 2 stitches, repeat from * all around (22 total stitches).\nRow 5: *2 sc in first stitch, 1 sc in next 4 stitches, repeat from * all around (26 total stitches).\nRow 6-10: 1 sc in each stitch (26 total stitches).\n\nFold inward and use tail to sew the end into the base, this is optional but makes the sides thicker and holds shape better.",
+            "skeins": 2,
+            "weight": 7,
+            "hook": "U/Hands",
+            "image_path": "",
+            "type": 4,
+            "level": 2,
+            "user": 1
+        }
+    },
+    {
+        "model": "crochetapi.project",
+        "pk": 12,
+        "fields": {
+            "name": "Single Crochet Hat",
+            "instructions": "Start by making a magic circle.\n\nRow 1: 10 Single crochet (sc) into magic circle, then pull circle tight, slip stitch to join, chain 1, pull down and turn.\nRow 2: 2 sc into each stitch around (20 stitches total), slip stitch to join, chain 1, pull down and turn.\nRow 3: *1 sc into next 2 stitches, 2 sc in next stitch. Repeat from * around (26 stitches total), slip stitch, chain 1, pull down and turn.\nRow 4: *1 sc into next 3 stitches, 2 sc in next stitch. Repeat from * around (32 stitches total), slip stitch, chain 1, pull down and turn.\nRow 5: *1 sc into next 4 stitches, 2 sc in next stitch. Repeat from * around (38 stitches total), slip stitch, chain 1, pull down and turn.\nRow 6-21: 1 sc in each stitch around (38 stitches total), slip stitch, chain 1, pull down and turn.\nRow 22: 1 slip stitch in each stitch around, join together and weave in tail.",
+            "skeins": 1,
+            "weight": 4,
+            "hook": "H/8",
+            "image_path": "",
+            "type": 1,
+            "level": 1,
+            "user": 3
+        }
+    }
+]

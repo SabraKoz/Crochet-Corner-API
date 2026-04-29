@@ -1,0 +1,128 @@
+[
+{
+    "model": "auth.user",
+    "pk": 1,
+    "fields": {
+        "password": "pbkdf2_sha256$1200000$2soxrOGCV7uw6VBobevLKo$9lYzL9euHx8Re0a1ERfiLUCn3JJBs1vPath0F/ZiYL8=",
+        "last_login": null,
+        "is_superuser": false,
+        "username": "Frodo",
+        "first_name": "Frodo",
+        "last_name": "Baggins",
+        "email": "frodo@shiremail.com",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2026-04-29T16:26:45.791Z",
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "auth.user",
+    "pk": 2,
+    "fields": {
+        "password": "pbkdf2_sha256$1200000$ggQYaLNp05AYpYNEF9hntR$cl61D13a0EcTVKfpfqoonwEzFaiCDyWep+WuWb/WMmM=",
+        "last_login": null,
+        "is_superuser": false,
+        "username": "Aragorn",
+        "first_name": "Aragorn",
+        "last_name": "Strider",
+        "email": "aragorn@rangers.com",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2026-04-29T16:27:16.753Z",
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "auth.user",
+    "pk": 3,
+    "fields": {
+        "password": "pbkdf2_sha256$1200000$XeSNwppPlPT4Kug5KlsaVz$khXGnMpnamN5Qkk6vzDz6ReYUviflvVSjF5PfehNAH4=",
+        "last_login": null,
+        "is_superuser": false,
+        "username": "Gandalf",
+        "first_name": "Gandalf",
+        "last_name": "Grey",
+        "email": "gandalf@wizards.com",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2026-04-29T16:27:39.590Z",
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "auth.user",
+    "pk": 4,
+    "fields": {
+        "password": "pbkdf2_sha256$1200000$8NVVPO2CnbrYEQySYWRPUI$tKyvKtWecBW2FCHs5SFQZ1H/m5CxskNOg5C02gDYxWA=",
+        "last_login": null,
+        "is_superuser": false,
+        "username": "Legolas",
+        "first_name": "Legolas",
+        "last_name": "Greenleaf",
+        "email": "legolas@elvesmail.com",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2026-04-29T16:28:03.476Z",
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "auth.user",
+    "pk": 5,
+    "fields": {
+        "password": "pbkdf2_sha256$1200000$aZR9J6uFLLVpI9f4U6gHEZ$t85uZXQto9cIZ1K5HCUyZsU+lBc+fsZdTESvHvMwwxs=",
+        "last_login": null,
+        "is_superuser": false,
+        "username": "Samwise",
+        "first_name": "Samwise",
+        "last_name": "Gamgee",
+        "email": "samwise@shiremail.com",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2026-04-29T16:28:35.559Z",
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "auth.user",
+    "pk": 6,
+    "fields": {
+        "password": "pbkdf2_sha256$1200000$HAErEvh36X2PmXxfJ9xn2i$OmVy4Tw2BcYBkgAauTuF8ibZYJzWZ9WxCanFE1Ao0ao=",
+        "last_login": null,
+        "is_superuser": false,
+        "username": "Arwen",
+        "first_name": "Arwen",
+        "last_name": "Evenstar",
+        "email": "arwen@rivendell.com",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2026-04-29T16:28:57.699Z",
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "auth.user",
+    "pk": 7,
+    "fields": {
+        "password": "pbkdf2_sha256$1200000$Z4NYM6C4XpOOUe9lEa3eQm$fjXwaoZexHt7eIY3xQ6RCFHwgrqEPA1EAIja0OdoOfM=",
+        "last_login": null,
+        "is_superuser": false,
+        "username": "Eowyn",
+        "first_name": "Eowyn",
+        "last_name": "Rohan",
+        "email": "eowyn@rohanmail.com",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2026-04-29T16:29:18.164Z",
+        "groups": [],
+        "user_permissions": []
+    }
+}
+]
