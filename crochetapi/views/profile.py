@@ -4,8 +4,27 @@ from rest_framework.viewsets import ViewSet
 from rest_framework.permissions import IsAuthenticatedOrReadOnly
 from rest_framework.response import Response
 from django.http import HttpResponseServerError
+from crochetapi.models import Project
+
+class ProfileProjectSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = Project
+        fields = (
+            "id", 
+            "name",
+            "instructions",
+            "skeins",
+            "weight",
+            "hook",
+            "image_path",
+            "type",
+            "level"
+        )
+        depth = 1
 
 class ProfileSerializer(serializers.ModelSerializer):
+    projects = ProfileProjectSerializer(many=True, read_only=True)
+
     class Meta:
         model = User
         fields = (
@@ -13,8 +32,11 @@ class ProfileSerializer(serializers.ModelSerializer):
             "username",
             "email",
             "first_name",
-            "last_name"
+            "last_name",
+            "projects"
         )
+
+
 
 class Profile(ViewSet):
     permission_classes = (IsAuthenticatedOrReadOnly,)
@@ -23,7 +45,7 @@ class Profile(ViewSet):
         try:
             current_user = request.user
 
-            serializer = ProfileSerializer(current_user, many=False, context={"request": request})
+            serializer = ProfileSerializer(current_user, context={"request": request})
 
             return Response(serializer.data)
         
