@@ -13,6 +13,7 @@ router.register(r"users", Users, "user")
 router.register(r"projects", Projects, "project")
 router.register(r"projecttypes", ProjectTypes, "projecttype")
 router.register(r"projectlevels", ProjectLevels, "projectlevel")
+router.register(r"profile", Profile, basename="profile")
 
 urlpatterns = [
     path("", include(router.urls)),

@@ -8,7 +8,7 @@
             "skeins": 1,
             "weight": 5,
             "hook": "I/9",
-            "image_path": "",
+            "image_path": "projects/velvet-infinity.png",
             "type": 2,
             "level": 2,
             "user": 4
@@ -23,7 +23,7 @@
             "skeins": 10,
             "weight": 4,
             "hook": "I/9",
-            "image_path": "",
+            "image_path": "projects/waffle-blanket.png",
             "type": 3,
             "level": 3,
             "user": 1
@@ -38,7 +38,7 @@
             "skeins": 8,
             "weight": 4,
             "hook": "H/8",
-            "image_path": "",
+            "image_path": "projects/v-stitch-blanket.png",
             "type": 3,
             "level": 2,
             "user": 3
@@ -53,7 +53,7 @@
             "skeins": 2,
             "weight": 4,
             "hook": "J/10",
-            "image_path": "",
+            "image_path": "projects/hood.png",
             "type": 2,
             "level": 3,
             "user": 2
@@ -68,7 +68,7 @@
             "skeins": 11,
             "weight": 7,
             "hook": "U/Hands",
-            "image_path": "",
+            "image_path": "projects/chunky-blanket-1.png",
             "type": 3,
             "level": 1,
             "user": 5
@@ -83,7 +83,7 @@
             "skeins": 12,
             "weight": 4,
             "hook": "G/7",
-            "image_path": "",
+            "image_path": "projects/wave-blanket-4.png",
             "type": 3,
             "level": 1,
             "user": 5
@@ -98,7 +98,7 @@
             "skeins": 6,
             "weight": 4,
             "hook": "H/8",
-            "image_path": "",
+            "image_path": "projects/rainbow-blanket.png",
             "type": 3,
             "level": 2,
             "user": 6
@@ -113,7 +113,7 @@
             "skeins": 1,
             "weight": 4,
             "hook": "H/8",
-            "image_path": "",
+            "image_path": "projects/slouchy-hat.png",
             "type": 1,
             "level": 2,
             "user": 6
@@ -128,7 +128,7 @@
             "skeins": 2,
             "weight": 4,
             "hook": "K/10.5",
-            "image_path": "",
+            "image_path": "projects/multi-hat.png",
             "type": 1,
             "level": 3,
             "user": 5
@@ -143,7 +143,7 @@
             "skeins": 8,
             "weight": 4,
             "hook": "I/9",
-            "image_path": "",
+            "image_path": "projects/basket-weave-blanket.png",
             "type": 3,
             "level": 3,
             "user": 6
@@ -158,7 +158,7 @@
             "skeins": 2,
             "weight": 7,
             "hook": "U/Hands",
-            "image_path": "",
+            "image_path": "projects/catbed.png",
             "type": 4,
             "level": 2,
             "user": 1
@@ -173,7 +173,7 @@
             "skeins": 1,
             "weight": 4,
             "hook": "H/8",
-            "image_path": "",
+            "image_path": "projects/single-crochet-hat.png",
             "type": 1,
             "level": 1,
             "user": 3
