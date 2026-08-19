@@ -36,8 +36,6 @@ class ProfileSerializer(serializers.ModelSerializer):
             "projects"
         )
 
-
-
 class Profile(ViewSet):
     permission_classes = (IsAuthenticatedOrReadOnly,)
 
@@ -49,5 +47,15 @@ class Profile(ViewSet):
 
             return Response(serializer.data)
         
+        except Exception:
+            return HttpResponseServerError()
+
+    def retrieve(self, request, pk=None):
+        try:
+            user = User.objects.get(pk=pk)
+            serializer = ProfileSerializer(user, context={"request": request})
+            return Response(serializer.data)
+        except User.DoesNotExist:
+            return Response({"message": "User not found"}, status=404)
         except Exception:
             return HttpResponseServerError()
